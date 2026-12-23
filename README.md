@@ -151,3 +151,8 @@ meaningfully improved this theme — specifically the terminal-only opacity
 approach (text stays crisp, background goes transparent; browsers, Discord,
 1Password etc. remain fully opaque) and `ffmpeg -q:v 2` wallpaper
 recompression, which took the backgrounds directory from 23MB to 9MB.
+
+## License
+
+The theme files are [MIT](LICENSE). The wallpapers are not covered by that
+license; they remain the property of their creators.
